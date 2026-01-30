@@ -1,0 +1,188 @@
+/* Google Fonts - Prompt for Modern Thai/English */
+@import url('https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600;700&display=swap');
+
+:root {
+    --primary: #4e54c8;
+    --primary-dark: #3f44a0;
+    --secondary: #8f94fb;
+    --accent: #ff6b6b;
+    --dark: #2d3436;
+    --light: #f9fbfc;
+    --white: #ffffff;
+    --success: #00b894;
+    --warning: #fdcb6e;
+    --danger: #d63031;
+    --glass: rgba(255, 255, 255, 0.95);
+    --glass-border: rgba(255, 255, 255, 0.2);
+    --shadow: 0 10px 30px rgba(0, 0, 0, 0.05);
+    --shadow-hover: 0 15px 35px rgba(78, 84, 200, 0.15);
+}
+
+body {
+    font-family: 'Prompt', sans-serif;
+    background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+    color: var(--dark);
+    line-height: 1.6;
+    min-height: 100vh;
+    padding-top: 80px;
+}
+
+/* Navbar */
+.navbar {
+    background: var(--white) !important;
+    box-shadow: 0 2px 15px rgba(0, 0, 0, 0.05);
+    padding: 1rem 0;
+}
+
+.navbar-brand {
+    font-weight: 700;
+    color: var(--primary) !important;
+    font-size: 1.5rem;
+    letter-spacing: -0.5px;
+}
+
+.nav-link {
+    color: var(--dark) !important;
+    font-weight: 500;
+    transition: all 0.3s;
+}
+
+.nav-link:hover {
+    color: var(--primary) !important;
+}
+
+.btn-light {
+    background: transparent;
+    border: 1px solid var(--primary);
+    color: var(--primary);
+}
+
+.btn-outline-light {
+    background: var(--primary);
+    border: 1px solid var(--primary);
+    color: var(--white);
+}
+
+.btn-outline-light:hover {
+    background: var(--primary-dark);
+    color: var(--white);
+}
+
+/* Cards & Containers */
+.card {
+    border: 1px solid var(--glass-border);
+    background: var(--glass);
+    border-radius: 20px;
+    box-shadow: var(--shadow);
+    transition: all 0.3s ease;
+    backdrop-filter: blur(10px);
+    overflow: hidden;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+    box-shadow: var(--shadow-hover);
+}
+
+.card-img-top {
+    height: 220px;
+    object-fit: cover;
+}
+
+/* Buttons */
+.btn {
+    border-radius: 50px;
+    padding: 0.6rem 1.5rem;
+    font-weight: 500;
+    letter-spacing: 0.5px;
+    transition: all 0.3s ease;
+}
+
+.btn-primary {
+    background: linear-gradient(45deg, var(--primary), var(--secondary));
+    border: none;
+    box-shadow: 0 4px 15px rgba(78, 84, 200, 0.3);
+}
+
+.btn-primary:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 8px 20px rgba(78, 84, 200, 0.4);
+    background: linear-gradient(45deg, var(--primary-dark), var(--primary));
+}
+
+.btn-outline-primary {
+    border: 2px solid var(--primary);
+    color: var(--primary);
+    background: transparent;
+}
+
+.btn-outline-primary:hover {
+    background: var(--primary);
+    color: var(--white);
+    border-color: var(--primary);
+}
+
+/* Forms */
+.form-control {
+    border-radius: 12px;
+    padding: 0.8rem 1rem;
+    border: 2px solid #edf2f7;
+    background: #f8fafc;
+    transition: all 0.3s;
+}
+
+.form-control:focus {
+    border-color: var(--secondary);
+    box-shadow: 0 0 0 4px rgba(143, 148, 251, 0.1);
+    background: var(--white);
+}
+
+/* Typography & Utilities */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-weight: 700;
+    color: var(--dark);
+    letter-spacing: -0.5px;
+}
+
+.text-primary {
+    color: var(--primary) !important;
+}
+
+.text-gradient {
+    background: linear-gradient(45deg, var(--primary), var(--secondary));
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.badge {
+    padding: 0.5em 1em;
+    border-radius: 30px;
+    font-weight: 500;
+}
+
+.bg-success {
+    background-color: rgba(0, 184, 148, 0.15) !important;
+    color: var(--success);
+}
+
+.bg-danger {
+    background-color: rgba(214, 48, 49, 0.15) !important;
+    color: var(--danger);
+}
+
+.bg-warning {
+    background-color: rgba(253, 203, 110, 0.15) !important;
+    color: #e1b12c;
+}
+
+/* Footer (if needed) */
+footer {
+    background: var(--white);
+    padding: 40px 0;
+    margin-top: 60px;
+}
